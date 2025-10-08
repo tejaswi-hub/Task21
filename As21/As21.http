@@ -1,0 +1,6 @@
+@As21_HostAddress = http://localhost:5091
+
+GET {{As21_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,19 @@
+﻿@model IEnumerable<As21.Model.Customer>
+
+<h2>Customer List</h2>
+<a asp-action="Create">Add New</a>
+<table>
+    <tr><th>Name</th><th>Email</th><th>Actions</th></tr>
+    @foreach (var c in Model)
+    {
+        <tr>
+            <td>@c.Name</td>
+            <td>@c.Email</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@c.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@c.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@c.Id">Delete</a>
+            </td>
+        </tr>
+    }
+</table>
